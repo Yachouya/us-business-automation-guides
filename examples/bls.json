@@ -1,0 +1,55 @@
+{
+  "confirmLatestPublishedValues": true,
+  "contracts": [
+    {
+      "id": "DEMO-001",
+      "baseMonth": "2025-09",
+      "currentMonth": "2026-09",
+      "baseCents": 100000,
+      "billedCents": 106000,
+      "components": [
+        {
+          "seriesId": "CUUR0000SA0",
+          "weightBps": 10000
+        }
+      ],
+      "floorBps": 0,
+      "capBps": 500,
+      "allowPreliminary": false
+    },
+    {
+      "id": "DEMO-002",
+      "baseMonth": "2025-09",
+      "currentMonth": "2026-09",
+      "baseCents": 200000,
+      "billedCents": 210000,
+      "components": [
+        {
+          "seriesId": "CUUR0000SA0",
+          "weightBps": 4000
+        },
+        {
+          "seriesId": "WPUFD4",
+          "weightBps": 4000
+        }
+      ],
+      "allowPreliminary": true
+    },
+    {
+      "id": "DEMO-MISSING-OCT-2025",
+      "baseMonth": "2025-10",
+      "currentMonth": "2026-10",
+      "baseCents": 100000,
+      "billedCents": 106000,
+      "components": [
+        {
+          "seriesId": "CUUR0000SA0",
+          "weightBps": 10000
+        }
+      ],
+      "floorBps": 0,
+      "capBps": 500,
+      "allowPreliminary": false
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "profile": {
+    "naics": [
+      "541511"
+    ],
+    "regions": [
+      "VA"
+    ],
+    "keywords": [
+      "software"
+    ],
+    "setAsides": [
+      "SBA"
+    ],
+    "minLeadDays": 7
+  },
+  "opportunities": [
+    {
+      "id": "EXAMPLE-1",
+      "title": "Software support",
+      "naics": "541511",
+      "region": "VA",
+      "setAside": "SBA",
+      "deadline": "2027-01-15",
+      "description": "Illustrative synthetic record"
+    }
+  ],
+  "asOf": "2026-12-07"
+}

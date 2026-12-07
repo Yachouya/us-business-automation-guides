@@ -65,3 +65,22 @@ Compare two equal adjacent date windows using public FDA SESE records. Inspect u
 If one of these workflows does not match your process, open a GitHub issue with a **fictional** example of the missing capability, or use the relevant Actor's issue tab on Apify. Never submit confidential contracts, invoices, account numbers, credentials, customer details or regulated data. These tools are not legal, tax, regulatory, or accounting advice. Prices and limits may change; verify the listing before running.
 
 No customer results, savings, or revenue are claimed. Examples are illustrative.
+
+## Free starter kit (five ready-to-use inputs)
+
+Download the [starter kit ZIP](https://github.com/Yachouya/us-business-automation-guides/releases/tag/starter-kit-v1). These are fictional business records or public-data query parameters, not customer data.
+
+| Workflow | Sample JSON | Open the paid Actor |
+|---|---|---|
+| 3PL credit reconciliation | [3pl-credit.json](examples/3pl-credit.json) | [Run](https://apify.com/tyach/3pl-shipping-credit-reconciler) |
+| Federal invoice interest | [federal-interest.json](examples/federal-interest.json) | [Run](https://apify.com/tyach/us-federal-prompt-payment-interest-reconciler) |
+| Government bid screening | [govcon.json](examples/govcon.json) | [Run](https://apify.com/tyach/us-govcon-bid-qualifier) |
+| FDA activity comparison | [fda.json](examples/fda.json) | [Run](https://apify.com/tyach/fda-510k-market-intelligence) |
+| Contract price adjustment | [bls.json](examples/bls.json) | [Run](https://apify.com/tyach/us-bls-contract-price-escalation-auditor) |
+
+1. Download the sample JSON and open its linked Actor.
+2. Select JSON input mode and paste the sample.
+3. Review the displayed price and set a suitable maximum charge before running.
+4. Inspect the output, then substitute your own pseudonymous data only if the workflow fits your needs.
+
+The starter kit is free to download; Actor runs are not necessarily free. FDA and BLS results depend on current public source availability. Fixed example dates are intentional for reproducibility. Do not upload confidential information. The authors maintain the linked commercial Actors.
