@@ -1,0 +1,12 @@
+{
+  "invoices": [
+    {
+      "id": "DEMO-INVOICE-1",
+      "principalCents": 150000,
+      "effectiveDueDate": "2026-07-01",
+      "paymentDate": "2026-07-11",
+      "interestPaidCents": 0,
+      "userConfirmedScope": true
+    }
+  ]
+}

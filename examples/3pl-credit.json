@@ -1,0 +1,32 @@
+{
+  "asOf": "2026-12-07",
+  "graceDays": 14,
+  "credits": [
+    {
+      "id": "DEMO-CREDIT-1",
+      "account": "DEMO-ACCOUNT",
+      "carrier": "DEMO-CARRIER",
+      "amountCents": 2500,
+      "expectedCents": 2500,
+      "postedDate": "2026-11-01"
+    }
+  ],
+  "entries": [
+    {
+      "id": "DEMO-LEDGER-1",
+      "creditId": "DEMO-CREDIT-1",
+      "account": "DEMO-ACCOUNT",
+      "carrier": "DEMO-CARRIER",
+      "amountCents": 1500,
+      "postedDate": "2026-11-03"
+    },
+    {
+      "id": "DEMO-LEDGER-2",
+      "creditId": "DEMO-CREDIT-1",
+      "account": "DEMO-ACCOUNT",
+      "carrier": "DEMO-CARRIER",
+      "amountCents": -300,
+      "postedDate": "2026-11-04"
+    }
+  ]
+}
