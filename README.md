@@ -68,7 +68,7 @@ No customer results, savings, or revenue are claimed. Examples are illustrative.
 
 ## Free starter kit (five ready-to-use inputs)
 
-Download the [starter kit ZIP](https://github.com/Yachouya/us-business-automation-guides/releases/tag/starter-kit-v1). These are fictional business records or public-data query parameters, not customer data.
+Download the [starter kit ZIP](https://github.com/Yachouya/us-business-automation-guides/releases/tag/starter-kit-v2). These are fictional business records or public-data query parameters, not customer data.
 
 | Workflow | Sample JSON | Open the paid Actor |
 |---|---|---|
@@ -84,3 +84,12 @@ Download the [starter kit ZIP](https://github.com/Yachouya/us-business-automatio
 4. Inspect the output, then substitute your own pseudonymous data only if the workflow fits your needs.
 
 The starter kit is free to download; Actor runs are not necessarily free. FDA and BLS results depend on current public source availability. Fixed example dates are intentional for reproducibility. Do not upload confidential information. The authors maintain the linked commercial Actors.
+## Spreadsheet-friendly CSV input (added December 7, 2026)
+
+The 3PL and federal invoice Actors now accept pasted comma-separated CSV text in addition to the original JSON inputs. Export your pseudonymous worksheet as CSV, using exact column headers and integer USD cents (e.g. 1250 means $12.50). Choose CSV in the Actor's Input format selector and paste the corresponding text. For federal invoices, leave recorded interest blank only when it is unknown; use true/false to confirm applicable scope.
+
+- [3PL carrier credits](examples/3pl-credits.csv)
+- [3PL ledger entries](examples/3pl-ledger.csv)
+- [Federal invoices](examples/federal-invoices.csv)
+
+Reports have Overview and Review details views; select the appropriate view for inspection or export. The examples are fictional. Do not send original invoices, banking details, client identifiers, or other confidential information. Existing JSON inputs remain supported.

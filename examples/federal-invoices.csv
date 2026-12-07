@@ -1,0 +1,5 @@
+id,principalCents,effectiveDueDate,paymentDate,interestPaidCents,userConfirmedScope
+DEMO-001,150000,2026-07-01,2026-07-11,0,true
+DEMO-002,1000000,2026-06-30,2026-09-13,5000,true
+DEMO-003,50000,2026-10-01,2026-10-01,0,true
+DEMO-004,100000,2026-10-01,2026-10-10,,false
