@@ -93,3 +93,16 @@ The 3PL and federal invoice Actors now accept pasted comma-separated CSV text in
 - [Federal invoices](examples/federal-invoices.csv)
 
 Reports have Overview and Review details views; select the appropriate view for inspection or export. The examples are fictional. Do not send original invoices, banking details, client identifiers, or other confidential information. Existing JSON inputs remain supported.
+
+## Catch breaking JSON changes before an automation release
+
+For n8n, Make, Zapier and API integration teams, a successful HTTP response can still break a downstream step if a required field disappears or changes type.
+
+Fictional baseline: `{"order_id":123,"amount":150}`. Changed payload: `{"orderId":123,"amount":"150"}`. A consumer expecting numeric `/order_id` and `/amount` now sees a missing path and a type change. The similar field name is only a possible rename; verify the producer contract first.
+
+1. Record each required downstream JSON Pointer path and expected type.
+2. Compare before and after samples, including missing, null and wrong-type cases.
+3. Route failures to review rather than silently coercing fields.
+4. Validate a batch of redacted samples and separately test the workflow in a controlled environment.
+
+Optional tool maintained by this guide's author: [Workflow Payload Guardian](https://mcpize.com/mcp/workflow-payload-guardian) offers read-only comparison, dependency validation and batch validation. Check the listing for current free and paid quotas. It does not monitor, execute or automatically repair workflows. Use fictional or redacted data only.
