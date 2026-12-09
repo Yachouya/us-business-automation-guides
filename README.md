@@ -106,3 +106,13 @@ Fictional baseline: `{"order_id":123,"amount":150}`. Changed payload: `{"orderId
 4. Validate a batch of redacted samples and separately test the workflow in a controlled environment.
 
 Optional tool maintained by this guide's author: [Workflow Payload Guardian](https://mcpize.com/mcp/workflow-payload-guardian) offers read-only comparison, dependency validation and batch validation. Check the listing for current free and paid quotas. It does not monitor, execute or automatically repair workflows. Use fictional or redacted data only.
+
+## Request a fixed-scope automation audit
+
+For teams using n8n, Make, Zapier or custom APIs: if a webhook payload or JSON mapping changes, we offer a small, clearly scoped review before you commit to a larger repair project.
+
+**Workflow Payload Audit — proposed starting price: USD 49.** One workflow, a fictional or redacted before/after payload pair, and up to 10 downstream field dependencies. Deliverable: written findings identifying missing fields, type mismatches, candidate renames, and a prioritized validation checklist. No production access or deployment is included. Any implementation work requires a separate agreed scope and quote.
+
+[Request a quote](https://github.com/Yachouya/us-business-automation-guides/issues/new?title=Workflow%20Payload%20Audit%20inquiry). State your automation platform, the type of issue, and desired outcome only. **This is a public issue: do not attach payloads, customer details, credentials, or private business records.** We will agree a secure exchange method, eligibility, payment method and scope before any paid work starts.
+
+Prefer self-service? [Workflow Payload Guardian](https://mcpize.com/mcp/workflow-payload-guardian) provides sample comparison and validation, with a free tier and optional paid plan. The examples above are illustrative, not customer case studies.
